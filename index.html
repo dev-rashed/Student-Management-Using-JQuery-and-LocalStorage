@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Javascript</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/iziToast.min.css"/>
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+    <div class="container mt-3">
+        <div class="row">
+            <div class="col-4">
+                <div class="card">
+                    <div class="card-header">
+                        Enter Student Details
+                    </div>
+                    <div class="card-body">
+                        <form action="#" class="registration-form">
+                            <div class="w-100 mb-3">
+                                <label for="">Name</label>
+                                <input type="text" class="form-control name" required>
+                            </div>
+                            <div class="w-100 mb-3">
+                                <label for="">ID</label>
+                                <input type="text" class="form-control id" required>
+                            </div>
+
+                            <div class="w-100 mb-3">
+                                <label for="">Department</label>
+                                <select name="Department" class="form-control department" required>
+                                    <option value="CSE">CSE</option>
+                                    <option value="EEE">EEE</option>
+                                    <option value="CE">CE</option>
+                                </select>
+                            </div>
+
+                            <button class="btn btn-primary submit-button" type="submit">Submit</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-8">
+                <div class="card">
+                    <div class="card-header">Student List</div>
+                    <div class="card-body">
+                        <table class="table">
+                            <thead>
+                                <tr>
+                                    <th scope="col">Name</th>
+                                    <th scope="col">ID</th>
+                                    <th scope="col">Department</th>
+                                    <th scope="col">Action</th>
+                                </tr>
+                            </thead>
+                            <tbody class="student-list">
+                                
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+
+    <script src="script/jquery-4.0.0.min.js"></script>
+    <script src="script/iziToast.min.js"></script>
+    <script src="script/script.js"></script>
+
+</body>
+
+</html>
